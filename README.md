@@ -179,13 +179,3 @@ CODEFEST_KRYPTX/
 ```
 
 ---
-
-## 👥 Team KRYPTX (SLIIT Codefest 2026)
-
-- **Sub-track**: Track 1B — *Connecting Facts Across Thousands of Pages*
-- **Institution**: Sri Lanka Institute of Information Technology (SLIIT)
-- **Roles & Contributions**:
-  - **Data Engineering**: Corpus extraction, chunking heuristics, Voyage AI vectorization.
-  - **Core AI & RAG Backend**: Multi-hop query planner, evidence ranking, grounded answer generator, FastAPI.
-  - **Frontend & UI/UX**: Next.js 16 chat interface, reasoning traces, interactive source viewer.
-  - **QA & Benchmarking**: Metric evaluation, rate-limit backoff survival, documentation.
